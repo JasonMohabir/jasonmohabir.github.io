@@ -22,30 +22,34 @@ social: false  # includes social icons at the bottom of the page
 
 I was born and raised in Woodhaven, Queens, New York City, and have deep family roots in Guyana 🇬🇾.
 
-I am a second-year PhD student in the Computational Biology and Bioinformatics program at Duke University, where I am affiliated with Paul Magwene. My research focuses on evolutionary and population genomics, with an emphasis on fungal pathogens.
+I am a second-year PhD student in the Computational Biology and Bioinformatics program at Duke University, where I work with Paul Magwene. My research is in evolutionary genomics, with a focus on fungal pathogens and genome evolution.
 
-I studied Computer Science as an undergraduate at Columbia Engineering, where I was introduced to bioinformatics and worked on transposon-encoded CRISPR–Cas systems.
+I studied Computer Science as an undergraduate at Columbia Engineering, where I was introduced to bioinformatics and worked on transposon-encoded CRISPR-Cas systems.
 
-Following my undergraduate degree, I worked at the Broad Institute of MIT & Harvard in the Genomic Center for Infectious Disease. There, I conducted research in medical mycology and vector-borne disease, and collaborated with the Guyana Ministry of Health to help develop a national pathogen surveillance program through the Harvard T.H. Chan School of Public Health.
+After college, I worked at the Broad Institute of MIT and Harvard in the Genomic Center for Infectious Disease. There, I contributed to research in medical mycology and vector-borne disease, and collaborated with the Guyana Ministry of Health through the Harvard T.H. Chan School of Public Health to support development of a national pathogen surveillance program.
 
-At Duke, my research training has included multiple rotations:
-- **Paul Magwene** — mobile genetic elements in pathogenic fungi  
-- **Amy Gladfelter** — intrinsic disorder in fungal proteins and biophysical evolution  
-- **Anne Yoder** — modeling gene flow and demographic history in mouse lemurs  
+At Duke, my research training has included rotations with:
+- **Paul Magwene** — mobile genetic elements and population genomics in pathogenic fungi  
+- **Amy Gladfelter** — intrinsically disordered proteins and biophysical evolution in fungi  
+- **Anne Yoder** — gene flow and demographic history in mouse lemurs  
 
 ---
 
 ## 🔬 Research Directions
 
-My doctoral research integrates three complementary directions:
+My dissertation asks how reproductive mode influences transposable element dynamics in *Cryptococcus neoformans*.
 
-1. **Life cycle–aware coalescent theory**  
-   Developing coalescent models for organisms with extended haploid phases, with applications to fungal systems.
+*Cryptococcus neoformans* is a globally important human fungal pathogen with a complex reproductive biology that includes bisexual reproduction, unisexual reproduction, and clonality. My work uses this system to understand how shifts in reproductive mode shape genome evolution across both recent and ancient timescales.
 
-2. **The *Cryptococcus* mobilome**  
-   Cataloging transposable elements across species, lineages, environments, and clinical contexts to understand genome evolution under different reproductive modes.
+My research currently focuses on three connected directions:
 
-3. **Dating reproductive transitions**  
-   Inferring the timing of unisexual mating and other lifestyle transitions, and testing for associated demographic bottlenecks and shifts in selection.
+1. **Reproductive mode and population genomic signatures**  
+   I study how transitions in mating system, especially shifts toward unisexual reproduction, leave detectable signatures in patterns of linkage disequilibrium, genetic diversity, and recombination.
 
-Together, these projects aim to understand how life cycle structure, recombination regime, and genome architecture shape patterns of genetic diversity, adaptation, and pathogenicity.
+2. **Transposable element dynamics in *Cryptococcus neoformans***  
+   I investigate how reproductive mode influences the abundance, turnover, and genomic distribution of transposable elements, and how these elements contribute to genome variation within and across lineages.
+
+3. **Transposable elements as markers of genome evolution**  
+   I use transposable elements to study both ancient genomic events that helped structure the *Cryptococcus* genome and more recent movements that generate genetic diversity and may provide a reservoir for adaptation during clinical infection.
+
+Broadly, my dissertation aims to connect mating system evolution, recombination, and transposable element biology to explain how genome architecture changes in a fungal pathogen.
