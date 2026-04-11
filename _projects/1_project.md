@@ -1,81 +1,31 @@
 ---
 layout: page
-title: project 1
-description: a project with a background image
+title: Mating System Evolution in Cryptococcus neoformans
+description: Detecting genomic signatures of unisexual reproduction in a fungal pathogen
 img: assets/img/12.jpg
 importance: 1
-category: work
-related_publications: einstein1956investigations, einstein1950meaning
+category: Duke University
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+*Cryptococcus neoformans* is a deadly fungal pathogen responsible for over 180,000 deaths annually, primarily in immunocompromised individuals. While the species is capable of both sexual and unisexual reproduction, the relative contribution of each mating mode in natural populations remains poorly understood.
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+## Overview
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+My dissertation's first aim addresses whether *C. neoformans* VNI populations have undergone a transition toward unisexual (same-sex) mating, which would leave characteristic genomic fingerprints distinct from outcrossing or clonal reproduction.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+## Approach
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, *bled* for your project, and then... you reveal its glory in the next row of images.
+Using population genomic data from ~100 VNI isolates, I apply a multi-pronged inference framework:
 
-
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
-
-
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-```html
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-```
-{% endraw %}
+- **Allele frequency spectrum (AFS):** Deviations from neutral expectations signal selfing or clonality
+- - **Linkage disequilibrium (LD) decay:** Slower LD decay indicates reduced recombination, consistent with inbreeding
+  - - **Identity-by-descent (IBD) tract lengths:** Long IBD tracts are a hallmark of recent inbreeding
+    - - **Forward simulations:** Using msprime and SLiM, I simulate competing reproductive models and use ABC-SMC to compare posterior model probabilities against observed summary statistics
+     
+      - ## Tools
+     
+      - Python (scikit-allel, tskit, msprime), SLiM, VCFtools, pixy, GATK, Snakemake, bash
+     
+      - ## Status
+     
+      - Active dissertation project — Magwene Lab, Duke University Department of Biology.
