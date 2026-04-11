@@ -4,7 +4,7 @@ title: Mating System Evolution in Cryptococcus neoformans
 description: Detecting genomic signatures of unisexual reproduction in a fungal pathogen
 img: assets/img/12.jpg
 importance: 1
-category: Duke University
+category: work
 ---
 
 *Cryptococcus neoformans* is a deadly fungal pathogen responsible for over 180,000 deaths annually, primarily in immunocompromised individuals. While the species is capable of both sexual and unisexual reproduction, the relative contribution of each mating mode in natural populations remains poorly understood.
