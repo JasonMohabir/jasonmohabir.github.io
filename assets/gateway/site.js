@@ -1,0 +1,1 @@
+(()=>{const scene=document.body.className.replace('scene-','');const path={home:'/',explore:'/explore/',research:'/research/',practice:'/practice/',about:'/about/',publications:'/publications/'}[scene];document.querySelectorAll('nav a').forEach(a=>{if(new URL(a.href).pathname===path)a.setAttribute('aria-current','page');});})();
