@@ -1,5 +1,5 @@
 ---
-layout: profile
+layout: gateway
 scene: home
 permalink: /
 browser_title: "Jason Mohabir — Evolutionary genomics"

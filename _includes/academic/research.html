@@ -1,7 +1,12 @@
+<div class="research-layout">
+<div class="opening">
 <h1>Research</h1>
-<p>I study how reproduction shapes the genomes of human fungal pathogens, particularly <i>Cryptococcus neoformans</i>. I use population genomic data to ask which evolutionary histories we can distinguish from the DNA we observe today.</p>
+<p class="lead">How much of a fungus’s reproductive history can we recover from its genome?</p>
+<p>I study <i>Cryptococcus neoformans</i>, a yeast that causes disease in humans. I look at which genetic variants tend to travel together and where mobile DNA has inserted into the genome. Both patterns can help us distinguish long periods of clonal growth from more frequent sexual reproduction.</p>
 
+</div>
 <nav class="contents" aria-label="Research topics">
+  <strong>On this page</strong>
   <a href="#mating">Sex and clonality</a>
   <a href="#isolation">Reproductive isolation</a>
   <a href="#elements">Transposons</a>
@@ -9,24 +14,24 @@
   <a href="#markov">Markov models</a>
   <a href="#surveillance">Genomic surveillance</a>
 </nav>
-
+<div class="reading">
 <section id="mating">
   <h2>Facultative sex and transitions to clonality</h2>
-  <p>A yeast cell can produce many generations of descendants by budding. Occasionally, cells enter a sexual cycle. This ability to reproduce both clonally and sexually is called <em>facultative sex</em>.</p>
-  <p>In many populations of <i>C. neoformans</i>, nearly all sampled isolates have the same mating type, α. Yet the genomes show evidence of recombination. One clue is that two genetically distinct α cells can mate. Even a single isolate can undergo sexual reproduction (<a href="https://doi.org/10.1073/pnas.2521779122">Sun et al., 2025</a>).</p>
-  <p>I’m interested in how to tell a lasting decline in the frequency of sex from a recent expansion of one successful clone. Both can leave a sample full of close relatives. One way to separate them is to ask whether the signal persists across places and years and among more distantly related isolates.</p>
+  <p>A yeast lineage can grow by budding for many generations and occasionally enter a sexual cycle. The ability to switch between clonal and sexual reproduction is called <em>facultative sex</em>.</p>
+  <p>In many populations of <i>C. neoformans</i>, nearly all sampled isolates have the same mating type, α. Yet the genomes show evidence of recombination. Two genetically distinct α cells can mate with each other. Even a single isolate can undergo sexual reproduction (<a href="https://doi.org/10.1073/pnas.2521779122">Sun et al., 2025</a>).</p>
+  <p>A sample full of close relatives could reflect a long-term decline in sex or the recent expansion of one successful clone. To distinguish those histories, I’m interested in whether the same pattern persists across places and years, even when we compare more distant relatives.</p>
 </section>
 
 <section id="isolation">
   <h2>Reproductive isolation and gene flow</h2>
   <p>Two lineages may rarely exchange genes because they seldom encounter one another, because they rarely mate when they do meet, or because their hybrid offspring leave few descendants. I’m interested in distinguishing these barriers and understanding how they change as lineages diverge.</p>
-  <p>Consider two different scales of divergence. Within <i>C. neoformans</i>, <a href="https://doi.org/10.1101/gr.218727.116">Desjardins et al. (2017)</a> found stretches of DNA that had crossed between otherwise distinct lineages. Between <i>C. neoformans</i> and its sister species <i>C. deneoformans</i>, <a href="https://doi.org/10.1371/journal.pgen.1008871">Priest et al. (2021)</a> studied why so few hybrid offspring survive. When does occasional mating translate into lasting gene flow?</p>
+  <p>Within <i>C. neoformans</i>, <a href="https://doi.org/10.1101/gr.218727.116">Desjardins et al. (2017)</a> found stretches of DNA that had crossed between otherwise distinct lineages. Between <i>C. neoformans</i> and its sister species <i>C. deneoformans</i>, <a href="https://doi.org/10.1371/journal.pgen.1008871">Priest et al. (2021)</a> studied why so few hybrid offspring survive. I want to know when occasional mating leads to lasting gene flow.</p>
 </section>
 
 <section id="elements">
   <h2>Transposons and sex</h2>
-  <p>Transposable elements are DNA sequences that can move to new sites in a genome. Some leave a copy behind. An element that makes more copies can spread within a cell even when it makes that cell less fit. What happens to those copies over many generations depends in part on how their hosts reproduce.</p>
-  <p><a href="https://doi.org/10.1093/genetics/101.3-4.519">Hickey (1982)</a> showed how sex can give an element access to new genetic backgrounds. Recombination can also help selection remove harmful insertions. And in <i>C. neoformans</i>, <a href="https://doi.org/10.1101/gad.1970910">Wang et al. (2010)</a> showed that the fungus uses RNA interference to suppress transposon activity during the sexual cycle.</p>
+  <p>Transposable elements (TEs) are stretches of DNA that can move within a genome. Some leave a copy behind. An element can multiply inside a cell even if it makes the cell less fit. Whether it spreads through the population depends partly on how its host reproduces.</p>
+  <p><a href="https://doi.org/10.1093/genetics/101.3-4.519">Hickey (1982)</a> showed how sex can give an element access to new genetic backgrounds. Recombination can also help selection remove harmful insertions. In <i>C. neoformans</i>, <a href="https://doi.org/10.1101/gad.1970910">Wang et al. (2010)</a> showed that the fungus uses RNA interference to suppress transposon activity during the sexual cycle.</p>
   <h3>When insertions come in bursts</h3>
   <p>A brief period of high activity can leave many new copies in a genome. In <i>C. neoformans</i>, transposon activity varies among strains and with environmental conditions (<a href="https://doi.org/10.1371/journal.pgen.1011979">Mackey et al., 2026</a>). I’m interested in how to recognize a past burst from the copies that survive today.</p>
   {% include academic/burst.html %}
@@ -35,27 +40,27 @@
     <msub><mi>C</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>C</mi><mi>t</mi></msub><mo>=</mo>
     <msub><mi>I</mi><mi>t</mi></msub><mo>−</mo><msub><mi>L</mi><mi>t</mi></msub><mo>.</mo>
   </math>
-  <p>In the animation each new insertion adds one copy and all copies persist. In a real lineage, gains and losses can cancel. A flat stretch on the plot could hide active turnover.</p>
+  <p>The animation shows a lineage that retains every insertion. If a lineage loses as many copies as it gains, the same plot would stay flat despite all that activity.</p>
   <h3>What can a copy count tell us?</h3>
   <p>In experimental populations of baker’s yeast, <a href="https://doi.org/10.7554/eLife.48548">Bast et al. (2019)</a> reported a decline in transposable element content during asexual reproduction. <a href="https://doi.org/10.1093/molbev/msab073">Chen and Zhang (2021)</a> revisited the data and found that the decline disappeared when they excluded samples with insufficient sequencing coverage. A copy can seem to disappear simply because too little DNA was sequenced to detect it.</p>
-  <p>Even a perfect count leaves out history. Two genomes might each carry ten copies because they inherited the same ten insertions. Alternatively, one lineage could have lost several and gained just as many at new sites. I study where copies occur and how their sequences are related to ask how often these gains and losses accompany changes in reproductive mode.</p>
+  <p>I therefore look at where each copy sits in the genome and how its sequence relates to the other copies. Shared insertion sites can point to inheritance from a common ancestor. A cluster of closely related copies at new sites could indicate recent activity.</p>
   <p>My interest in mobile DNA began at Columbia, where I worked on the diversity of <a href="https://doi.org/10.1016/j.molcel.2021.12.021">CRISPR-associated transposons</a>.</p>
 </section>
 
 <section id="coalescent">
   <h2>The coalescent under facultative sex</h2>
-  <p>Pick a position in the genome and trace two sampled copies of that position backward in time. Eventually, the two lineages meet in a common ancestor. The <em>coalescent</em> describes the random genealogy we get by tracing this process across a sample.</p>
+  <p>At any one position in the genome, each sampled sequence has a line of descent. Traced backward in time, two lines merge when they reach the same ancestral copy. The <em>coalescent</em> is a probability model for the tree formed by these mergers.</p>
   {% include academic/genealogy.html %}
-  <p>For a baseline, take a neutral haploid population of constant effective size <i>N</i><sub>e</sub> with random mixing. With <i>k</i> ancestral lineages there are <i>k</i>(<i>k</i> − 1)/2 possible pairs. In <a href="https://doi.org/10.1016/0304-4149(82)90011-4">Kingman’s coalescent</a>, each pair merges at rate 1/<i>N</i><sub>e</sub> per generation. The total rate and mean waiting time to the next merger are</p>
+  <p>I start with a neutral haploid population of constant effective size <i>N</i><sub>e</sub> with random mixing. With <i>k</i> ancestral lineages there are <i>k</i>(<i>k</i> − 1)/2 possible pairs. In <a href="https://doi.org/10.1016/0304-4149(82)90011-4">Kingman’s coalescent</a>, each pair merges at rate 1/<i>N</i><sub>e</sub> per generation. The total rate and mean waiting time to the next merger are</p>
   <math display="block" aria-label="Lambda k equals k times k minus one divided by twice N e. The expected waiting time is one over lambda k.">
     <msub><mi>λ</mi><mi>k</mi></msub><mo>=</mo>
     <mfrac><mrow><mi>k</mi><mo>(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn><msub><mi>N</mi><mi>e</mi></msub></mrow></mfrac>
     <mo>,</mo><mspace width="0.85em"/><mi mathvariant="normal">E</mi><mo>[</mo><msub><mi>T</mi><mi>k</mi></msub><mo>]</mo><mo>=</mo>
     <mfrac><mn>1</mn><msub><mi>λ</mi><mi>k</mi></msub></mfrac><mo>.</mo>
   </math>
-  <p>With five lineages there are ten possible pairs. With two, only one pair remains, so the final merger takes ten times as long on average as the first. The intervals in any single genealogy vary.</p>
+  <p>The five lineages in the figure give ten possible pairs. Once only two lineages remain, just one pair can merge. The expected wait for that last merger is ten times the expected wait for the first.</p>
   <h3>How often does sex separate two sites?</h3>
-  <p>A tree at one site cannot by itself tell us how often sex occurs. Now pick a second position. The two sites may share the same family tree for many generations. A crossover between them can send their ancestry down different paths. If sex is rare, how far apart must two sites be before their genealogies are effectively independent?</p>
+  <p>Recombination can give neighboring sites different ancestors. Comparing the genealogies at two sites can therefore tell us more about how often sex occurs than either tree alone. How far apart must two sites be before their genealogies become effectively independent?</p>
   {% include academic/mosaic.html %}
   <p>Suppose a generation is sexual with probability <i>σ</i>. Let <i>r</i> be the chance that the sites trace to different parental chromosomes given a sexual generation. If clonal reproduction always transmits the sites together, the probability of separation in one generation is</p>
   <math display="block" aria-label="Probability of separation in one generation equals sigma times r">
@@ -73,23 +78,25 @@
 
 <section id="markov">
   <h2>Markov models for population genomic inference</h2>
-  <p>My computational expertise is in Markov models. In a Markov chain, the present state contains all the information the model uses to predict the next state. Choosing that state means deciding what information about the past we need to keep.</p>
-  <p>Let <i>Z</i><sub>i</sub> denote the state at genomic position <i>i</i>. In a first-order model, conditioning on the current state makes the earlier states irrelevant to the next transition.</p>
+  <p>When we compare two genomes, we can see where the DNA sequences differ. What we want to infer is how long ago they shared an ancestor at each position. I specialize in Markov models, which let us use evidence from nearby sites to make that inference.</p>
+  <p>Suppose the hidden state <i>Z</i><sub>i</sub> describes the age of that ancestor at position <i>i</i>. A first-order Markov model assumes that once we know the current state, earlier states add no information about the next one.</p>
   <math display="block" aria-label="The probability of the next state given all previous states equals its probability given just the current state">
     <mi mathvariant="normal">P</mi><mo>(</mo><msub><mi>Z</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>∣</mo><msub><mi>Z</mi><mn>1</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>Z</mi><mi>i</mi></msub><mo>)</mo>
     <mo>=</mo><mi mathvariant="normal">P</mi><mo>(</mo><msub><mi>Z</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>∣</mo><msub><mi>Z</mi><mi>i</mi></msub><mo>)</mo><mo>.</mo>
   </math>
-  <p>When comparing two genomes we can see where the sequences differ. We cannot directly observe how long ago they shared an ancestor at each position.</p>
   <p><a href="https://doi.org/10.1038/nature10231">Li and Durbin (2011)</a> used a hidden Markov model to study human population history. In their pairwise sequentially Markovian coalescent (PSMC), the hidden state represents a range of times to that common ancestor. Transition probabilities describe how likely that state is to change as we move along the chromosome. Older ancestors generally allow more time for differences to accumulate. Nearby sites often share a genealogy, so a run of differences gives more evidence about ancestry than a single mismatch.</p>
   {% include academic/filtering.html %}
-  <p>The animation simplifies ancestry to two states, recent and old. Each starts with probability ½, and the chance of changing states between adjacent windows is 6%. A DNA difference occurs in a window with probability 10% in the recent state and 72% in the old state. These illustrative values let us see why a single difference and a cluster of differences carry different weight.</p>
+  <p>Watch what happens at window 4. A single difference raises the probability of older ancestry, but the estimate quickly falls as more matching windows come into view. The cluster of differences starting at window 11 pushes the estimate much higher.</p>
+  <details class="parameters"><summary>Model assumptions for the animation</summary><p>The two states, recent and old, start with equal probability. The chance of switching states between adjacent windows is 6%. The probability of at least one DNA difference in a window is 10% in the recent state and 72% in the old state. These are illustrative parameters.</p></details>
   <p>I’m interested in what happens to this inference when the frequency of sex changes over time. Could a model that assumes a constant rate of sex mistake a transition toward clonality for a change in population size?</p>
 </section>
 
 <section id="surveillance">
   <h2>Human pathogenic fungi and genomic surveillance</h2>
-  <p>When closely related isolates appear in different hospitals, their similarity is only meaningful in the context of the wider population. If the same lineage is common across a region, independent introductions can look like local spread. Which comparison samples would help distinguish the two?</p>
+  <p>The same problem of shared ancestry arises in genomic surveillance. If hospitals in two cities report closely related isolates, a common regional lineage could make independent introductions look like local transmission. Samples collected outside the hospitals can help distinguish these possibilities.</p>
   <p>One example comes from <i>Candida auris</i>. <a href="https://doi.org/10.1016/S1473-3099(18)30597-8">Chow et al. (2018)</a> combined genome sequences with patients’ healthcare histories to identify multiple introductions into the United States and subsequent transmission.</p>
-  <p>My own work on human fungal pathogens includes a <a href="https://doi.org/10.1128/mbio.01592-24">study of cryptococcal meningitis in Malawi</a>, where we examined fungal genomes alongside measurements of antifungal drug exposure and clinical outcomes. I also contributed to a <a href="https://doi.org/10.1111/myc.13578">study of the mucormycosis outbreak in Delhi</a>.</p>
-  <p>Through the Harvard T.H. Chan School of Public Health, I collaborated with Guyana’s Ministry of Health to support a national pathogen surveillance program. I also co-developed <a href="{{ '/practice/#vectreeid' | relative_url }}">VecTreeID</a>, which uses short DNA sequences to identify insect vectors and reports how precisely the available evidence can resolve their identity.</p>
+  <p>At the Broad Institute, I contributed to a <a href="https://doi.org/10.1128/mbio.01592-24">study of cryptococcal meningitis in Malawi</a>, where we examined fungal genomes alongside measurements of antifungal drug exposure and clinical outcomes. I also contributed to a <a href="https://doi.org/10.1111/myc.13578">study of the mucormycosis outbreak in Delhi</a>.</p>
+  <p>Through the Harvard T.H. Chan School of Public Health, I collaborated with Guyana’s Ministry of Health to support a national pathogen surveillance program. I also co-developed <a href="{{ '/practice/#vectreeid' | relative_url }}">VecTreeID</a>, which identifies insect vectors from short DNA sequences and reports the most specific taxonomic rank the evidence supports.</p>
 </section>
+</div>
+</div>

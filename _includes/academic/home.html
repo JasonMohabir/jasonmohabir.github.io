@@ -1,43 +1,92 @@
-<section class="profile"><div class="bio"><h1>Jason Parashuram Mohabir</h1><p class="affiliation">PhD student · Computational Biology & Bioinformatics<br>Duke University</p><p>I study the population genetics of mating systems and the evolution of transposable elements in <i>Cryptococcus neoformans</i>. I’m interested in how reproductive mode shapes genetic variation, and what the histories of mobile elements can tell us about genome evolution.</p><p>I work with <a href="https://magwenelab.github.io/">Paul Magwene</a> at Duke. Previously, I studied Computer Science at Columbia Engineering and worked at the Broad Institute’s Genomic Center for Infectious Disease.</p><div class="profile-links"><a href="mailto:jason.mohabir@duke.edu">Email</a><a href="https://github.com/JasonMohabir">GitHub</a><a href="https://magwenelab.github.io/members.html">Lab profile</a></div></div><img class="portrait" src="{{ '/assets/gateway/jason.jpg' | relative_url }}" width="512" height="512" alt="Jason Mohabir"></section>
-<section class="research-overview" id="research" aria-labelledby="research-title">
+<section class="profile">
+  <div class="bio">
+    <h1>Jason Parashuram Mohabir</h1>
+    <p class="affiliation">PhD student · Computational Biology &amp; Bioinformatics<br>Duke University</p>
+    <p>I study the population genetics of mating systems and the evolution of transposable elements in <i>Cryptococcus neoformans</i>. I’m interested in how reproductive mode shapes genetic variation, and what the histories of mobile elements can tell us about genome evolution.</p>
+    <p>I work with <a href="https://magwenelab.github.io/">Paul Magwene</a> at Duke. Previously, I studied Computer Science at Columbia Engineering and worked at the Broad Institute’s Genomic Center for Infectious Diseases.</p>
+    <div class="profile-links">
+      <a href="mailto:jason.mohabir@duke.edu">Email</a>
+      <a href="https://github.com/JasonMohabir">GitHub</a>
+      <a href="https://magwenelab.github.io/members.html">Lab profile</a>
+    </div>
+  </div>
+  <img class="portrait" src="{{ '/assets/gateway/jason.jpg' | relative_url }}" width="512" height="512" alt="Jason Mohabir">
+</section>
+
+<section id="research" aria-labelledby="research-title">
   <div class="section-heading">
     <h2 id="research-title">Research</h2>
-    <a href="{{ '/research/' | relative_url }}">All research</a>
+    <a href="{{ '/research/' | relative_url }}">Research in depth →</a>
   </div>
-<section id="sex">
-  <h3>Sex, clonality and reproductive isolation</h3>
-  <p>Does finding the same fungal clone repeatedly mean that sex has become rare, or has one lineage simply expanded? I study <a href="{{ '/research/#mating' | relative_url }}">transitions to clonality</a> and how <a href="{{ '/research/#isolation' | relative_url }}">reproductive isolation</a> develops between lineages that can still mate.</p>
+  <section class="topic" id="sex">
+    <div>
+      <h3>Sex, clonality and reproductive isolation</h3>
+      <p>In many populations of <i>C. neoformans</i>, one mating type dominates. Yet the genomes show evidence of recombination. How often does this yeast have sex?</p>
+      <p>Two cells of the same mating type can carry different versions of a gene. When they mate, their descendants can inherit new combinations of those variants (<a href="https://doi.org/10.1073/pnas.2521779122">Sun et al., 2025</a>).</p>
+      <p>I study how to distinguish a <a href="{{ '/research/#mating' | relative_url }}">transition to clonality</a> from the recent spread of a single clone. I’m also interested in <a href="{{ '/research/#isolation' | relative_url }}">reproductive isolation</a> between lineages that can still mate.</p>
+    </div>
+    {% include academic/mosaic.html %}
+  </section>
+  <section class="topic" id="transposons">
+    <div>
+      <h3>Transposons and sex</h3>
+      <p>A transposon is a stretch of DNA that can move to a new site in the genome. Some transposons leave a copy behind.</p>
+      <p>Sex can help these elements reach new lineages (<a href="https://doi.org/10.1093/genetics/101.3-4.519">Hickey, 1982</a>). During mating, <i>C. neoformans</i> can also silence these elements (<a href="https://doi.org/10.1101/gad.1970910">Wang et al., 2010</a>).</p>
+      <p>I compare where transposons occur and how their copies are related. Can we recognize a <a href="{{ '/research/#elements' | relative_url }}">past burst of insertions</a> from the copies that survive today?</p>
+    </div>
+    {% include academic/burst.html %}
+  </section>
+  <section class="topic" id="ancestry">
+    <div>
+      <h3>The coalescent under facultative sex</h3>
+      <p>Every site in a chromosome has a family tree. Trace the ancestry of one site backward through five yeast isolates and the five lineages eventually merge into one. A different site can have a different tree.</p>
+      <p>The <a href="{{ '/research/#coalescent' | relative_url }}">coalescent</a> describes the timing and order of those mergers. I study how trees vary along a chromosome when many generations of clonal growth separate sexual cycles (<a href="https://doi.org/10.1534/genetics.118.301244">Hartfield et al., 2018</a>).</p>
+    </div>
+    {% include academic/genealogy.html %}
+  </section>
+  <section class="topic" id="inference">
+    <div>
+      <h3>Population genomic inference</h3>
+      <p>I specialize in <a href="{{ '/research/#markov' | relative_url }}">Markov models</a> for population genetics. One application is estimating how long ago two sequences shared an ancestor.</p>
+      <p>Nearby stretches of DNA often share a history. A cluster of differences between two sequences can give stronger evidence of an ancient split than an isolated mismatch.</p>
+      <p>Could a model that assumes a constant frequency of sex mistake a shift toward clonality for a change in population size?</p>
+    </div>
+    {% include academic/filtering.html %}
+  </section>
+  <section class="topic surveillance" id="surveillance">
+    <div>
+      <h3>Genomic surveillance</h3>
+      <p>When closely related fungi appear in different hospitals, did the pathogen spread locally or arrive independently? Answering that question requires knowing which lineages are common in the wider population.</p>
+      <p>I’ve worked on the genomics of human fungal pathogens and insect vectors. I also collaborated with Guyana’s Ministry of Health to support a national <a href="{{ '/research/#surveillance' | relative_url }}">pathogen surveillance program</a>.</p>
+    </div>
+    <figure class="published">
+      <a href="{{ '/publications/#figure-credits' | relative_url }}"><img width="403" height="525" src="{{ '/assets/gateway/stott.jpg' | relative_url }}" alt="Phylogeny of Cryptococcus isolates. Open the full figure and attribution."></a>
+      <figcaption>Phylogeny of <i>Cryptococcus</i> isolates. <a href="{{ '/publications/#figure-credits' | relative_url }}">Stott et al. (2024), Fig. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+    </figure>
+  </section>
 </section>
 
-<section id="transposons">
-  <h3>Transposons and sex</h3>
-  <p>Sex can help mobile DNA spread between lineages (<a href="https://doi.org/10.1093/genetics/101.3-4.519">Hickey, 1982</a>). Yet <i>C. neoformans</i> can silence transposons during mating (<a href="https://doi.org/10.1101/gad.1970910">Wang et al., 2010</a>). I study how the frequency of sex shapes the <a href="{{ '/research/#elements' | relative_url }}">gain and loss of transposons</a>.</p>
-</section>
-
-<section id="inference">
-  <h3>Population genomic inference</h3>
-  <p>I specialize in <a href="{{ '/research/#markov' | relative_url }}">Markov models</a> for population genetics. My work on the <a href="{{ '/research/#coalescent' | relative_url }}">coalescent under facultative sex</a> asks whether we can infer how often sex occurs from the way ancestry changes along a chromosome. For background, see <a href="https://doi.org/10.1534/genetics.118.301244">Hartfield et al. (2018)</a>.</p>
-</section>
-
-<section id="surveillance">
-  <h3>Genomic surveillance</h3>
-  <p>When the same pathogen appears in several places, how can we distinguish local spread from independent introductions? My interest in <a href="{{ '/research/#surveillance' | relative_url }}">genomic surveillance</a> draws on my work with Guyana’s Ministry of Health and my research on fungal infections and insect vectors.</p>
-</section>
-</section>
-
-<div class="figure-pair">
-  {% include academic/burst.html %}
-  {% include academic/genealogy.html %}
-  {% include academic/mosaic.html %}
-  {% include academic/filtering.html %}
-</div>
-<section class="section" id="publications"><div class="section-heading"><h2>Selected publications</h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
-<article class="paper">
-  <div>
-    <h3><a href="https://doi.org/10.1111/1755-0998.14088">A Short-Read Amplicon Sequencing Protocol and Bioinformatic Pipeline for Ecological Surveillance of Dipteran Disease Vectors</a></h3>
-    <p class="authors">Lima-Cordón*, <strong>Mohabir*</strong>, Sooklall*, et al. (*Co-first authors)</p>
-    <p class="venue"><i>Molecular Ecology Resources</i>, 2025. <a class="doi" href="https://doi.org/10.1111/1755-0998.14088">Paper</a> · <a href="{{ '/practice/#vectreeid' | relative_url }}">Software</a></p>
+<section id="publications">
+  <div class="section-heading">
+    <h2>Selected publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications →</a>
   </div>
-</article>
-<article class="paper illustrated"><a class="paper-image" href="https://doi.org/10.1128/mbio.01592-24" aria-label="View Integration of genomic and pharmacokinetic data to predict clinical outcomes in HIV-associated cryptococcal meningitis"><img src="{{ '/assets/gateway/stott.jpg' | relative_url }}" alt="Published phylogenetic relationships among Cryptococcus isolates, Stott et al. 2024, Figure 3"></a><div><h3><a href="https://doi.org/10.1128/mbio.01592-24">Integration of genomic and pharmacokinetic data to predict clinical outcomes in HIV-associated cryptococcal meningitis</a></h3><p class="authors">Stott, <strong>Mohabir</strong>, Bowers, et al.</p><p class="venue"><i>mBio</i>, 2024. <a class="doi" href="https://doi.org/10.1128/mbio.01592-24">Paper</a></p></div></article><article class="paper"><div><h3><a href="https://doi.org/10.1038/s41586-022-05059-4">Selective TnsC recruitment enhances the fidelity of RNA-guided transposition</a></h3><p class="authors">Hoffmann, Kim, Beh, et al. <span class="muted">(including Jason T. Mohabir)</span></p><p class="venue"><i>Nature</i>, 2022. <a class="doi" href="https://doi.org/10.1038/s41586-022-05059-4">Paper</a></p></div></article><article class="paper"><div><h3><a href="https://doi.org/10.1016/j.molcel.2021.12.021">Evolutionary and mechanistic diversity of Type I-F CRISPR-associated transposons</a></h3><p class="authors">Klompe, Jaber, Beh, <strong>Mohabir</strong>, Bernheim & Sternberg</p><p class="venue"><i>Molecular Cell</i>, 2022. <a class="doi" href="https://doi.org/10.1016/j.molcel.2021.12.021">Paper</a></p></div></article><p class="figure-credit">Selected peer-reviewed work. <a href="{{ '/publications/#figure-credits' | relative_url }}">Figure credits</a>.</p></section>
-<section class="section compact-section code-summary"><div class="section-heading"><h2>Selected code</h2><a href="{{ '/practice/' | relative_url }}">Projects & tools</a></div><p><a href="https://github.com/JasonMohabir/CRISPR-TTN">CRISPR-TTN</a> · <a href="https://github.com/broadinstitute/amplicon_taxonomic_identification">Amplicon taxonomic identification</a> · <a href="https://github.com/broadinstitute/malaria-amplicon-pipeline">Malaria amplicon pipeline</a></p></section>
+  {% include academic/vectreeid.html %}
+  {% include academic/stott.html %}
+  {% include academic/hoffmann.html %}
+  {% include academic/klompe.html %}
+</section>
+<section id="software">
+  <div class="section-heading">
+    <h2>Research software</h2>
+    <a href="{{ '/practice/' | relative_url }}">All software →</a>
+  </div>
+  <dl class="directory">
+    <dt><a href="{{ '/practice/#vectreeid' | relative_url }}">VecTreeID</a></dt>
+    <dd>Identify insect vectors from short DNA barcodes.</dd>
+    <dt><a href="{{ '/practice/#crispr-ttn' | relative_url }}">CRISPR-TTN</a></dt>
+    <dd>Predict Cas9 cutting with a pair of neural networks.</dd>
+    <dt><a href="{{ '/practice/#amplicons' | relative_url }}">Malaria amplicon pipeline</a></dt>
+    <dd>Infer sequence variants from noisy sequencing reads.</dd>
+  </dl>
+</section>
