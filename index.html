@@ -1,90 +1,178 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jason Mohabir — Evolutionary genomics</title>
-<meta name="description" content="Jason Mohabir, PhD student at Duke University. Population genetics of mating systems, transposable element evolution, and phylogenetics.">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="/assets/gateway/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/gateway/site.css?v=evo-2">
-<link rel="stylesheet" href="/assets/gateway/evolution.css?v=2">
-</head><body class="scene-home"><a class="skip" href="#main">Skip to content</a>
-<div class="site"><header><a class="site-name" href="/">Jason Mohabir</a><nav aria-label="Main navigation"><a href="/" data-page="home">Home</a><a href="/research/" data-page="research">Research</a><a href="/publications/" data-page="publications">Publications</a><a href="/practice/" data-page="practice">Code</a><a href="/about/" data-page="about">About</a><button class="jump-button" id="open-jump" aria-label="Open quick navigation" title="Quick navigation: press / or Control/Command K" hidden>⌘K <span aria-hidden="true">/</span></button></nav></header><main id="main">
-<section class="profile"><div class="bio"><h1>Jason Parashuram Mohabir</h1><p class="affiliation">PhD student · Computational Biology & Bioinformatics<br>Duke University</p><p>I study the population genetics of mating systems and the evolution of transposable elements in <i>Cryptococcus neoformans</i>. I’m interested in how reproductive mode shapes genetic variation, and what the histories of mobile elements can tell us about genome evolution.</p><p>I work with <a href="https://magwenelab.github.io/">Paul Magwene</a> at Duke. Previously, I studied Computer Science at Columbia Engineering and worked at the Broad Institute’s Genomic Center for Infectious Disease.</p><div class="profile-links"><a href="mailto:jason.mohabir@duke.edu">Email</a><a href="https://github.com/JasonMohabir">GitHub</a><a href="https://magwenelab.github.io/members.html">Lab profile</a></div></div><img class="portrait" src="/assets/gateway/jason.jpg" width="512" height="512" alt="Jason Mohabir"></section>
-<section class="research-overview" id="research" aria-labelledby="research-title">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jason Mohabir — Evolutionary genomics</title>
+  <meta name="description" content="Jason Mohabir studies facultative sex, transposons and population genomics in human pathogenic fungi at Duke University.">
+  <link rel="icon" href="/assets/gateway/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/gateway/site.css?v=4">
+  <script defer src="/assets/gateway/site.js?v=4"></script>
+
+  <link rel="stylesheet" href="/assets/gateway/evolution.css?v=4">
+  <script defer src="/assets/gateway/evolution.js?v=4"></script>
+
+</head>
+<body class="scene-home">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="site-name" href="/">Jason Mohabir</a>
+  <nav aria-label="Main navigation">
+    <a href="/" data-page="home">Home</a>
+    <a href="/research/" data-page="research">Research</a>
+    <a href="/publications/" data-page="publications">Publications</a>
+    <a href="/practice/" data-page="practice">Software</a>
+    <a href="/about/" data-page="about">About</a>
+  </nav>
+  <button type="button" id="open-jump" aria-label="Find a page" title="Find a page (press /)" aria-haspopup="dialog" hidden>
+    <svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.1"/><path d="m13 13 5 5"/></svg>
+  </button>
+</header>
+<main id="main">
+  <section class="profile">
+  <div class="bio">
+    <h1>Jason Parashuram Mohabir</h1>
+    <p class="affiliation">PhD student · Computational Biology &amp; Bioinformatics<br>Duke University</p>
+    <p>I study the population genetics of mating systems and the evolution of transposable elements in <i>Cryptococcus neoformans</i>. I’m interested in how reproductive mode shapes genetic variation, and what the histories of mobile elements can tell us about genome evolution.</p>
+    <p>I work with <a href="https://magwenelab.github.io/">Paul Magwene</a> at Duke. Previously, I studied Computer Science at Columbia Engineering and worked at the Broad Institute’s Genomic Center for Infectious Diseases.</p>
+    <div class="profile-links">
+      <a href="mailto:jason.mohabir@duke.edu">Email</a>
+      <a href="https://github.com/JasonMohabir">GitHub</a>
+      <a href="https://magwenelab.github.io/members.html">Lab profile</a>
+    </div>
+  </div>
+  <img class="portrait" src="/assets/gateway/jason.jpg" width="512" height="512" alt="Jason Mohabir">
+</section>
+
+<section id="research" aria-labelledby="research-title">
   <div class="section-heading">
     <h2 id="research-title">Research</h2>
-    <a href="/research/">All research</a>
+    <a href="/research/">Research in depth →</a>
   </div>
-<section id="sex">
-  <h3>Sex, clonality and reproductive isolation</h3>
-  <p>Does finding the same fungal clone repeatedly mean that sex has become rare, or has one lineage simply expanded? I study <a href="/research/#mating">transitions to clonality</a> and how <a href="/research/#isolation">reproductive isolation</a> develops between lineages that can still mate.</p>
-</section>
-
-<section id="transposons">
-  <h3>Transposons and sex</h3>
-  <p>Sex can help mobile DNA spread between lineages (<a href="https://doi.org/10.1093/genetics/101.3-4.519">Hickey, 1982</a>). Yet <i>C. neoformans</i> can silence transposons during mating (<a href="https://doi.org/10.1101/gad.1970910">Wang et al., 2010</a>). I study how the frequency of sex shapes the <a href="/research/#elements">gain and loss of transposons</a>.</p>
-</section>
-
-<section id="inference">
-  <h3>Population genomic inference</h3>
-  <p>I specialize in <a href="/research/#markov">Markov models</a> for population genetics. My work on the <a href="/research/#coalescent">coalescent under facultative sex</a> asks whether we can infer how often sex occurs from the way ancestry changes along a chromosome. For background, see <a href="https://doi.org/10.1534/genetics.118.301244">Hartfield et al. (2018)</a>.</p>
-</section>
-
-<section id="surveillance">
-  <h3>Genomic surveillance</h3>
-  <p>When the same pathogen appears in several places, how can we distinguish local spread from independent introductions? My interest in <a href="/research/#surveillance">genomic surveillance</a> draws on my work with Guyana’s Ministry of Health and my research on fungal infections and insect vectors.</p>
-</section>
-</section>
-
-<div class="figure-pair">
-  <figure id="burst" data-evolution="burst">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 414" font-family="Arial, sans-serif" role="img" aria-label="Three schematic fungal chromosomes start with three TE copies. Nine insertions occur between generations 35 and 61. The total reaches fourteen by generation 100."><image href="/assets/gateway/burst.svg" width="560" height="414"/></svg>
-  <div class="transport" hidden>
-    <button type="button">Play</button>
-    <input type="range" min="0" max="1000" value="1000" aria-label="A transposon burst timeline">
-    <a href="/assets/gateway/Transposon-burst.gif" download aria-label="Download Transposon burst GIF">GIF ↓</a>
-  </div>
-  <figcaption><strong>A transposon burst.</strong> Each orange mark is a new copy. The shaded interval shows nine insertions in a short burst. The three chromosomes and event times are illustrative.</figcaption>
-</figure>
-  <figure id="genealogy" data-evolution="genealogy">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 414" font-family="Arial, sans-serif" role="img" aria-label="At a single locus in five haploid yeast isolates, five lineages merge backward in time to form a single common ancestor."><image href="/assets/gateway/genealogy.svg" width="560" height="414"/></svg>
-  <div class="transport" hidden>
-    <button type="button">Play</button>
-    <input type="range" min="0" max="1000" value="1000" aria-label="The fungal coalescent timeline">
-    <a href="/assets/gateway/Fungal-coalescent.gif" download aria-label="Download Fungal coalescent GIF">GIF ↓</a>
-  </div>
-  <figcaption><strong>The fungal coalescent.</strong> Follow one site backward from five yeast isolates. Each orange dot marks two lineages meeting in a common ancestor. Time is scaled by haploid effective population size. The branching times are illustrative.</figcaption>
-</figure>
-  <figure id="mosaic" data-evolution="mosaic">
+  <section class="topic" id="sex">
+    <div>
+      <h3>Sex, clonality and reproductive isolation</h3>
+      <p>In many populations of <i>C. neoformans</i>, one mating type dominates. Yet the genomes show evidence of recombination. How often does this yeast have sex?</p>
+      <p>Two cells of the same mating type can carry different versions of a gene. When they mate, their descendants can inherit new combinations of those variants (<a href="https://doi.org/10.1073/pnas.2521779122">Sun et al., 2025</a>).</p>
+      <p>I study how to distinguish a <a href="/research/#mating">transition to clonality</a> from the recent spread of a single clone. I’m also interested in <a href="/research/#isolation">reproductive isolation</a> between lineages that can still mate.</p>
+    </div>
+    <figure id="mosaic" data-evolution="mosaic">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 414" font-family="Arial, sans-serif" role="img" aria-label="Eight founder chromosomes pass segments through three successive rounds of sexual reproduction. The final chromosome contains a segment from each founder."><image href="/assets/gateway/mosaic.svg" width="560" height="414"/></svg>
   <div class="transport" hidden>
     <button type="button">Play</button>
     <input type="range" min="0" max="1000" value="1000" aria-label="Recombination across generations timeline">
-    <a href="/assets/gateway/Recombination.gif" download aria-label="Download Recombination GIF">GIF ↓</a>
+    <a href="/assets/gateway/Recombination.gif" download aria-label="Download Recombination GIF">Download GIF</a>
   </div>
-  <figcaption><strong>Recombination across generations.</strong> Follow the colored segments through three rounds of mating. Each ribbon traces the part of a chromosome that passes to the next generation. The crossover positions are illustrative.</figcaption>
+  <figcaption><strong>Recombination.</strong> Each ribbon traces the chromosome segment inherited from a parent. The three rounds of mating are illustrative.</figcaption>
 </figure>
-  <figure id="filtering" data-evolution="filtering">
+  </section>
+  <section class="topic" id="transposons">
+    <div>
+      <h3>Transposons and sex</h3>
+      <p>A transposon is a stretch of DNA that can move to a new site in the genome. Some transposons leave a copy behind.</p>
+      <p>Sex can help these elements reach new lineages (<a href="https://doi.org/10.1093/genetics/101.3-4.519">Hickey, 1982</a>). During mating, <i>C. neoformans</i> can also silence these elements (<a href="https://doi.org/10.1101/gad.1970910">Wang et al., 2010</a>).</p>
+      <p>I compare where transposons occur and how their copies are related. Can we recognize a <a href="/research/#elements">past burst of insertions</a> from the copies that survive today?</p>
+    </div>
+    <figure id="burst" data-evolution="burst">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 414" font-family="Arial, sans-serif" role="img" aria-label="Three schematic fungal chromosomes start with three TE copies. Nine insertions occur between generations 35 and 61. The total reaches fourteen by generation 100."><image href="/assets/gateway/burst.svg" width="560" height="414"/></svg>
+  <div class="transport" hidden>
+    <button type="button">Play</button>
+    <input type="range" min="0" max="1000" value="1000" aria-label="A transposon burst timeline">
+    <a href="/assets/gateway/Transposon-burst.gif" download aria-label="Download Transposon burst GIF">Download GIF</a>
+  </div>
+  <figcaption><strong>Transposon burst.</strong> Orange marks show new copies. Nine insertions occur during the shaded interval in this illustrative lineage.</figcaption>
+</figure>
+  </section>
+  <section class="topic" id="ancestry">
+    <div>
+      <h3>The coalescent under facultative sex</h3>
+      <p>Every site in a chromosome has a family tree. Trace the ancestry of one site backward through five yeast isolates and the five lineages eventually merge into one. A different site can have a different tree.</p>
+      <p>The <a href="/research/#coalescent">coalescent</a> describes the timing and order of those mergers. I study how trees vary along a chromosome when many generations of clonal growth separate sexual cycles (<a href="https://doi.org/10.1534/genetics.118.301244">Hartfield et al., 2018</a>).</p>
+    </div>
+    <figure id="genealogy" data-evolution="genealogy">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 414" font-family="Arial, sans-serif" role="img" aria-label="At a single locus in five haploid yeast isolates, five lineages merge backward in time to form a single common ancestor."><image href="/assets/gateway/genealogy.svg" width="560" height="414"/></svg>
+  <div class="transport" hidden>
+    <button type="button">Play</button>
+    <input type="range" min="0" max="1000" value="1000" aria-label="The fungal coalescent timeline">
+    <a href="/assets/gateway/Fungal-coalescent.gif" download aria-label="Download Fungal coalescent GIF">Download GIF</a>
+  </div>
+  <figcaption><strong>Fungal ancestry.</strong> Each orange dot marks a common ancestor at one site. Time runs upward in units of effective population size. The tree is illustrative.</figcaption>
+</figure>
+  </section>
+  <section class="topic" id="inference">
+    <div>
+      <h3>Population genomic inference</h3>
+      <p>I specialize in <a href="/research/#markov">Markov models</a> for population genetics. One application is estimating how long ago two sequences shared an ancestor.</p>
+      <p>Nearby stretches of DNA often share a history. A cluster of differences between two sequences can give stronger evidence of an ancient split than an isolated mismatch.</p>
+      <p>Could a model that assumes a constant frequency of sex mistake a shift toward clonality for a change in population size?</p>
+    </div>
+    <figure id="filtering" data-evolution="filtering">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 414" font-family="Arial, sans-serif" role="img" aria-label="A two-state hidden Markov model reads DNA differences in forty windows and updates the probability that two sequences share an older common ancestor."><image href="/assets/gateway/filtering.svg" width="560" height="414"/></svg>
   <div class="transport" hidden>
     <button type="button">Play</button>
     <input type="range" min="0" max="1000" value="1000" aria-label="Inferring ancestry timeline">
-    <a href="/assets/gateway/Hidden-Markov-model.gif" download aria-label="Download Hidden Markov model GIF">GIF ↓</a>
+    <a href="/assets/gateway/Hidden-Markov-model.gif" download aria-label="Download Hidden Markov model GIF">Download GIF</a>
   </div>
-  <figcaption><strong>Inferring ancestry.</strong> Each orange window contains at least one DNA difference. The curve updates the probability of an older common ancestor using only the windows seen so far. The observations are synthetic.</figcaption>
+  <figcaption><strong>Hidden Markov model.</strong> Each orange window contains a DNA difference. The curve uses only the observations seen so far. The sequences are synthetic.</figcaption>
 </figure>
-</div>
-<section class="section" id="publications"><div class="section-heading"><h2>Selected publications</h2><a href="/publications/">All publications</a></div>
-<article class="paper">
-  <div>
-    <h3><a href="https://doi.org/10.1111/1755-0998.14088">A Short-Read Amplicon Sequencing Protocol and Bioinformatic Pipeline for Ecological Surveillance of Dipteran Disease Vectors</a></h3>
-    <p class="authors">Lima-Cordón*, <strong>Mohabir*</strong>, Sooklall*, et al. (*Co-first authors)</p>
-    <p class="venue"><i>Molecular Ecology Resources</i>, 2025. <a class="doi" href="https://doi.org/10.1111/1755-0998.14088">Paper</a> · <a href="/practice/#vectreeid">Software</a></p>
+  </section>
+  <section class="topic surveillance" id="surveillance">
+    <div>
+      <h3>Genomic surveillance</h3>
+      <p>When closely related fungi appear in different hospitals, did the pathogen spread locally or arrive independently? Answering that question requires knowing which lineages are common in the wider population.</p>
+      <p>I’ve worked on the genomics of human fungal pathogens and insect vectors. I also collaborated with Guyana’s Ministry of Health to support a national <a href="/research/#surveillance">pathogen surveillance program</a>.</p>
+    </div>
+    <figure class="published">
+      <a href="/publications/#figure-credits"><img width="403" height="525" src="/assets/gateway/stott.jpg" alt="Phylogeny of Cryptococcus isolates. Open the full figure and attribution."></a>
+      <figcaption>Phylogeny of <i>Cryptococcus</i> isolates. <a href="/publications/#figure-credits">Stott et al. (2024), Fig. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+    </figure>
+  </section>
+</section>
+
+<section id="publications">
+  <div class="section-heading">
+    <h2>Selected publications</h2>
+    <a href="/publications/">All publications →</a>
   </div>
+  <article class="paper">
+  <h3><a href="https://doi.org/10.1111/1755-0998.14088">A Short-Read Amplicon Sequencing Protocol and Bioinformatic Pipeline for Ecological Surveillance of Dipteran Disease Vectors</a></h3>
+  <p>Lima-Cordón<sup>*</sup>, <strong>Mohabir<sup>*</sup></strong>, Sooklall<sup>*</sup>, et al. <i>Molecular Ecology Resources</i>, 2025. <span><sup>*</sup>Co-first authors.</span> <a href="/practice/#vectreeid">Software</a></p>
 </article>
-<article class="paper illustrated"><a class="paper-image" href="https://doi.org/10.1128/mbio.01592-24" aria-label="View Integration of genomic and pharmacokinetic data to predict clinical outcomes in HIV-associated cryptococcal meningitis"><img src="/assets/gateway/stott.jpg" alt="Published phylogenetic relationships among Cryptococcus isolates, Stott et al. 2024, Figure 3"></a><div><h3><a href="https://doi.org/10.1128/mbio.01592-24">Integration of genomic and pharmacokinetic data to predict clinical outcomes in HIV-associated cryptococcal meningitis</a></h3><p class="authors">Stott, <strong>Mohabir</strong>, Bowers, et al.</p><p class="venue"><i>mBio</i>, 2024. <a class="doi" href="https://doi.org/10.1128/mbio.01592-24">Paper</a></p></div></article><article class="paper"><div><h3><a href="https://doi.org/10.1038/s41586-022-05059-4">Selective TnsC recruitment enhances the fidelity of RNA-guided transposition</a></h3><p class="authors">Hoffmann, Kim, Beh, et al. <span class="muted">(including Jason T. Mohabir)</span></p><p class="venue"><i>Nature</i>, 2022. <a class="doi" href="https://doi.org/10.1038/s41586-022-05059-4">Paper</a></p></div></article><article class="paper"><div><h3><a href="https://doi.org/10.1016/j.molcel.2021.12.021">Evolutionary and mechanistic diversity of Type I-F CRISPR-associated transposons</a></h3><p class="authors">Klompe, Jaber, Beh, <strong>Mohabir</strong>, Bernheim & Sternberg</p><p class="venue"><i>Molecular Cell</i>, 2022. <a class="doi" href="https://doi.org/10.1016/j.molcel.2021.12.021">Paper</a></p></div></article><p class="figure-credit">Selected peer-reviewed work. <a href="/publications/#figure-credits">Figure credits</a>.</p></section>
-<section class="section compact-section code-summary"><div class="section-heading"><h2>Selected code</h2><a href="/practice/">Projects & tools</a></div><p><a href="https://github.com/JasonMohabir/CRISPR-TTN">CRISPR-TTN</a> · <a href="https://github.com/broadinstitute/amplicon_taxonomic_identification">Amplicon taxonomic identification</a> · <a href="https://github.com/broadinstitute/malaria-amplicon-pipeline">Malaria amplicon pipeline</a></p></section>
-</main><footer><span>Jason Parashuram Mohabir</span><div><a href="mailto:jason.mohabir@duke.edu">Email</a><a href="https://github.com/JasonMohabir">GitHub</a></div><a href="https://github.com/JasonMohabir/jasonmohabir.github.io">View source</a><span class="colour-rule" aria-hidden="true"></span></footer></div>
+  <article class="paper">
+  <h3><a href="https://doi.org/10.1128/mbio.01592-24">Integration of genomic and pharmacokinetic data to predict clinical outcomes in HIV-associated cryptococcal meningitis</a></h3>
+  <p>Stott, <strong>Mohabir</strong>, Bowers, et al. <i>mBio</i>, 2024.</p>
+</article>
+  <article class="paper">
+  <h3><a href="https://doi.org/10.1038/s41586-022-05059-4">Selective TnsC recruitment enhances the fidelity of RNA-guided transposition</a></h3>
+  <p>Hoffmann, Kim, Beh, Wang, Vo, Gelsinger, George, Acree, <strong>Mohabir</strong>, Fernández &amp; Sternberg. <i>Nature</i>, 2022.</p>
+</article>
+  <article class="paper">
+  <h3><a href="https://doi.org/10.1016/j.molcel.2021.12.021">Evolutionary and mechanistic diversity of Type I-F CRISPR-associated transposons</a></h3>
+  <p>Klompe, Jaber, Beh, <strong>Mohabir</strong>, Bernheim &amp; Sternberg. <i>Molecular Cell</i>, 2022.</p>
+</article>
+</section>
+<section id="software">
+  <div class="section-heading">
+    <h2>Research software</h2>
+    <a href="/practice/">All software →</a>
+  </div>
+  <dl class="directory">
+    <dt><a href="/practice/#vectreeid">VecTreeID</a></dt>
+    <dd>Identify insect vectors from short DNA barcodes.</dd>
+    <dt><a href="/practice/#crispr-ttn">CRISPR-TTN</a></dt>
+    <dd>Predict Cas9 cutting with a pair of neural networks.</dd>
+    <dt><a href="/practice/#amplicons">Malaria amplicon pipeline</a></dt>
+    <dd>Infer sequence variants from noisy sequencing reads.</dd>
+  </dl>
+</section>
+</main>
+<footer>
+  <span>Jason Parashuram Mohabir</span>
+  <a href="mailto:jason.mohabir@duke.edu">Email</a>
+  <a href="https://github.com/JasonMohabir">GitHub</a>
+  <a href="https://github.com/JasonMohabir/jasonmohabir.github.io">Site source</a>
+  <a href="#main">Back to top ↑</a>
+</footer>
 <dialog class="command-dialog" id="jump-dialog" aria-labelledby="jump-title">
   <div class="command-head"><strong id="jump-title">Find a page</strong><button id="close-jump">Close</button></div>
   <input id="jump-search" type="search" aria-label="Search pages" autocomplete="off">
@@ -102,10 +190,13 @@
     <a href="/research/#mosaic" data-keywords="mosaic crossover GIF">Recombination animation</a>
     <a href="/research/#filtering" data-keywords="filtering HMM GIF">Hidden Markov model animation</a>
     <a href="/publications/" data-keywords="papers">Publications</a>
-    <a href="/practice/" data-keywords="code tools repositories amplicon crispr-ttn">Software</a>
+    <a href="/practice/" data-keywords="code tools repositories">Software</a>
     <a href="/practice/#vectreeid">VecTreeID</a>
+    <a href="/practice/#crispr-ttn" data-keywords="neural network Cas9">CRISPR-TTN</a>
+    <a href="/practice/#amplicons" data-keywords="sequence variants">Malaria amplicon pipeline</a>
     <a href="/about/" data-keywords="email">About and contact</a>
     <p class="no-results" hidden>No matching pages.</p>
   </div>
 </dialog>
-<script src="/assets/gateway/site.js?v=evo-2" defer></script><script src="/assets/gateway/evolution.js?v=evo-2" defer></script></body></html>
+</body>
+</html>

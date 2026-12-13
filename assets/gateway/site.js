@@ -12,3 +12,23 @@ dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoun
 dialog.addEventListener('keydown',e=>{const visible=links.filter(a=>!a.hidden);if(e.key==='Enter'&&e.target===search&&visible.length){e.preventDefault();visible[0].click();}if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const index=visible.indexOf(document.activeElement),delta=e.key==='ArrowDown'?1:-1;visible[index<0?(delta===1?0:visible.length-1):(index+delta+visible.length)%visible.length]?.focus();}});
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();dialog.open?dialog.close():show();}else if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.closest('input,textarea,select,[contenteditable="true"]')){e.preventDefault();show();}});
 })();
+
+// Keep the research index aligned with the section crossing the reading line.
+(() => {
+  const index = document.querySelector('.contents');
+  if (!index) return;
+  const links = [...index.querySelectorAll('a[href^="#"]')];
+  const topics = links.map(link => document.querySelector(link.hash));
+  function highlight() {
+    const bottom = window.innerHeight + scrollY >= document.documentElement.scrollHeight - 3;
+    const active = bottom ? topics.length - 1 :
+      topics.findLastIndex(topic => topic.getBoundingClientRect().top < innerHeight * 0.28);
+    links.forEach((link, i) => {
+      if (i === active) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  window.addEventListener('resize',highlight);
+  highlight();
+})();

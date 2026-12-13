@@ -6,14 +6,14 @@
   <title>Research software — Jason Mohabir</title>
   <meta name="description" content="Jason Mohabir’s research software for DNA barcode classification, sequence comparison and genomics.">
   <link rel="icon" href="/assets/gateway/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/gateway/academic.css?v=evo-2">
-  <script defer src="/assets/gateway/site.js?v=evo-2"></script>
+  <link rel="stylesheet" href="/assets/gateway/site.css?v=4">
+  <script defer src="/assets/gateway/site.js?v=4"></script>
 
-<link rel="stylesheet" href="/assets/gateway/evolution.css?v=2">
 </head>
 <body class="scene-practice">
 <a class="skip" href="#main">Skip to content</a>
 <header>
+  <a class="site-name" href="/">Jason Mohabir</a>
   <nav aria-label="Main navigation">
     <a href="/" data-page="home">Home</a>
     <a href="/research/" data-page="research">Research</a>
@@ -21,22 +21,24 @@
     <a href="/practice/" data-page="practice">Software</a>
     <a href="/about/" data-page="about">About</a>
   </nav>
-  <a class="byline" href="/">Jason Mohabir</a>
+  <button type="button" id="open-jump" aria-label="Find a page" title="Find a page (press /)" aria-haspopup="dialog" hidden>
+    <svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.1"/><path d="m13 13 5 5"/></svg>
+  </button>
 </header>
 <main id="main">
   <h1>Research software</h1>
 <section id="vectreeid">
   <h2>VecTreeID</h2>
-  <p>Suppose a short stretch of DNA from a mosquito matches two species equally well. What should a classifier report?</p>
-  <p>I co-developed VecTreeID to identify insects from short DNA sequences called barcodes. We compare each barcode with reference sequences and use a phylogenetic tree to see where it fits among known species. If several plausible placements fall within one genus, we can report the genus and leave the species unresolved.</p>
-  <p>The distinction matters when the species we sampled is missing from the reference database. Even a close match could be a relative. In our study, we applied VecTreeID to 1,986 mosquitoes from Colombia, Guyana and Venezuela.</p>
+  <p>A short DNA sequence from a mosquito can match two species equally well. If both belong to the same genus, the most useful answer may be the genus.</p>
+  <p>I co-developed VecTreeID to identify insects from short DNA sequences called barcodes. The software combines sequence similarity with placement on a reference tree to decide how specific an identification the data support.</p>
+  <p>This matters when the species we sampled is missing from the reference database. Even a close match could be a relative. We applied VecTreeID to 1,986 mosquitoes from Colombia, Guyana and Venezuela.</p>
   <p class="more"><a href="https://github.com/broadinstitute/amplicon_taxonomic_identification">Source code</a> <a href="https://doi.org/10.1111/1755-0998.14088">Paper in <i>Molecular Ecology Resources</i> (2025)</a></p>
 </section>
 
 <section id="crispr-ttn">
   <h2>CRISPR-TTN</h2>
-  <p>A guide RNA and a potential DNA target play different roles. Should a model represent them with the same features?</p>
-  <p>CRISPR-TTN predicts whether Cas9 cuts a potential target. It uses two neural networks, one for each input. Each maps its sequence to a point in a shared space. For a given guide, the model learns to place targets with observed cutting closer to the guide than targets without observed cutting. This turns a prediction about a pair of sequences into a comparison of distances.</p>
+  <p>CRISPR-TTN predicts whether Cas9 cuts a potential DNA target. A guide RNA and a target play different roles, so the model represents them with separate neural networks.</p>
+  <p>The networks map both sequences into a shared space. During training, the model learns to place each guide closer to targets that were cut than to those that were left intact. The distance between two points then gives a score for that pair of sequences.</p>
   <p class="more"><a href="https://github.com/JasonMohabir/CRISPR-TTN">Source code</a></p>
 </section>
 
@@ -46,14 +48,15 @@
   <p class="more"><a href="https://github.com/broadinstitute/malaria-amplicon-pipeline">Source code</a></p>
 </section>
 
-<h2>Figure review</h2>
-<p>I’m developing a local tool that keeps figures alongside the code that produced them. I use it to compare revisions and record why I chose a particular version for a paper or a talk.</p>
+<h2>Research figures</h2>
+<p>I’m developing a local tool for comparing figures with earlier versions and keeping each version with the code that produced it. I use it to record why I chose a particular version for a paper or a talk.</p>
 </main>
 <footer>
-  <a href="mailto:jason.mohabir@duke.edu">jason.mohabir@duke.edu</a>
+  <span>Jason Parashuram Mohabir</span>
+  <a href="mailto:jason.mohabir@duke.edu">Email</a>
   <a href="https://github.com/JasonMohabir">GitHub</a>
   <a href="https://github.com/JasonMohabir/jasonmohabir.github.io">Site source</a>
-  <button type="button" id="open-jump" title="Find a page (press /)" hidden>Search (/)</button>
+  <a href="#main">Back to top ↑</a>
 </footer>
 <dialog class="command-dialog" id="jump-dialog" aria-labelledby="jump-title">
   <div class="command-head"><strong id="jump-title">Find a page</strong><button id="close-jump">Close</button></div>
@@ -72,8 +75,10 @@
     <a href="/research/#mosaic" data-keywords="mosaic crossover GIF">Recombination animation</a>
     <a href="/research/#filtering" data-keywords="filtering HMM GIF">Hidden Markov model animation</a>
     <a href="/publications/" data-keywords="papers">Publications</a>
-    <a href="/practice/" data-keywords="code tools repositories amplicon crispr-ttn">Software</a>
+    <a href="/practice/" data-keywords="code tools repositories">Software</a>
     <a href="/practice/#vectreeid">VecTreeID</a>
+    <a href="/practice/#crispr-ttn" data-keywords="neural network Cas9">CRISPR-TTN</a>
+    <a href="/practice/#amplicons" data-keywords="sequence variants">Malaria amplicon pipeline</a>
     <a href="/about/" data-keywords="email">About and contact</a>
     <p class="no-results" hidden>No matching pages.</p>
   </div>
