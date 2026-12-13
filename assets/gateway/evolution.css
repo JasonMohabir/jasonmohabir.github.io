@@ -1,0 +1,16 @@
+.figure-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; margin:2rem 0 }
+figure[data-evolution] { min-width:0; max-width:38rem; margin:1.5rem auto; break-inside:avoid; width:100% }
+.figure-pair figure { margin:0 auto }
+figure[data-evolution] svg { display:block; width:100%; height:auto; background:white }
+figure[data-evolution] figcaption { color:#435458; font: .9rem/1.55 Georgia,serif; margin-top:.6rem }
+figure[data-evolution] strong { color:#1b383d }
+.transport { display:flex; align-items:center; gap:1rem; border-bottom:1px solid #dae3e2; padding:.2rem .3rem .45rem }
+.transport button { color:#00645f; border:none; padding:.3rem 0; width:3rem; font: 500 .9rem/1.4 Arial,sans-serif; background:transparent; cursor:pointer }
+.transport input { accent-color:#006e69; flex:1; cursor:pointer; min-width:0; height:1.5rem }
+.scene-research math[display="block"] { margin:1.25rem auto; font-size:clamp(1rem,4.3vw,1.32rem); color:#123935 }
+@media(max-width:820px){.figure-pair {grid-template-columns:1fr; gap:1.8rem}}
+@media(max-width:360px){.scene-research math[display="block"] {font-size:.88rem}}
+@media print {.transport {display:none}}
+.transport a { color:#00645f; font:500 .88rem/1.4 Arial,sans-serif; white-space:nowrap; text-underline-offset:.2em }
+.transport a:hover { text-decoration:underline }
+.transport input { width:0 }
